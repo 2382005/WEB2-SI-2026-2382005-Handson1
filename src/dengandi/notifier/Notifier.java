@@ -1,5 +1,6 @@
 package dengandi.notifier;
 
-public class Notifier {
-    
+// Interface
+interface Notifier {
+    void notify(String name);
 }

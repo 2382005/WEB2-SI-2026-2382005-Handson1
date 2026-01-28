@@ -1,5 +1,6 @@
 package dengandi.calculator;
 
-public class Operation {
-    
+// Interface untuk operasi
+interface Operation {
+    int execute(int a, int b);
 }
